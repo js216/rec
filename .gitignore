@@ -1,0 +1,4 @@
+*.swp
+.claude
+tmp
+build

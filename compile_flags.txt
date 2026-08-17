@@ -1,0 +1,5 @@
+-xc
+-std=c99
+-Isrc
+-I/usr/lib/jvm/default-java/include
+-I/usr/lib/jvm/default-java/include/linux
